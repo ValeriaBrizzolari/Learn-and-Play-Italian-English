@@ -95,6 +95,7 @@ body {
   gap: 20px;
   padding: 14px 18px;
   position: relative;
+  z-index: 1000;
 }
 
 .brand {
@@ -481,6 +482,7 @@ h1 {
     flex-direction: column;
     gap: 14px;
     align-items: stretch;
+    z-index: 1001;
   }
 
   .menu-toggle:checked + .hamburger + .nav-menu {
