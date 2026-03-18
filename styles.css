@@ -472,7 +472,8 @@ h1 {
     top: calc(100% + 12px);
     left: 0;
     right: 0;
-    background: rgba(255, 255, 255, 0.96);
+    background: #ffffff;
+    opacity: 1;
     border: 3px solid var(--border);
     border-radius: 22px;
     box-shadow: var(--shadow-soft);
@@ -498,6 +499,12 @@ h1 {
 
   .hero {
     padding: 18px 0 8px;
+  }
+  .hero-buttons {
+    justify-content: center;
+  }
+  .hero-text {
+    text-align: center;
   }
 
   h1 {
