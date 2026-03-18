@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learn and Play Italian English</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-clouds"></div>
+
+    <header class="site-header">
+      <div class="nav-shell">
+        <a href="#home" class="brand">
+          <span class="brand-icon">
+            <img src="images/earth-icon.png" alt="Earth icon" />
+          </span>
+          <span class="brand-text">Learn & Play</span>
+        </a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+        <label for="menu-toggle" class="hamburger" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="nav-menu">
+          <a href="#home" data-en="Home" data-it="Home">Home</a>
+          <a href="#games" data-en="Games" data-it="Giochi">Games</a>
+          <a href="#how-it-works" data-en="How it works" data-it="Come funziona"
+            >How it works</a
+          >
+          <button type="button" class="lang-toggle" id="lang-toggle">
+            Italiano
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-wrap">
+      <section class="hero" id="home">
+        <div class="hero-text">
+          <p
+            class="eyebrow"
+            data-en="Italian ↔ English vocabulary games"
+            data-it="Giochi di vocabolario italiano ↔ inglese"
+          >
+            Italian ↔ English vocabulary games
+          </p>
+
+          <h1
+            data-en="Learn and Play Italian English"
+            data-it="Impara e gioca con italiano e inglese"
+          >
+            Learn and Play Italian English
+          </h1>
+
+          <p
+            class="hero-copy"
+            data-en="Fun little games to practise words in both languages. Pick a category, switch direction, and learn by playing."
+            data-it="Piccoli giochi divertenti per praticare parole in entrambe le lingue. Scegli una categoria, cambia direzione e impara giocando."
+          >
+            Fun little games to practise words in both languages.
+          </p>
+
+          <div class="hero-buttons">
+            <a
+              href="#games"
+              class="btn btn-primary"
+              data-en="Choose a game"
+              data-it="Scegli un gioco"
+            >
+              Choose a game
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap">
+          <img
+            src="images/hero.png"
+            alt="Playful Italian and English learning illustration"
+            class="hero-image"
+          />
+        </div>
+      </section>
+
+      <section class="games-section" id="games">
+        <div class="section-heading">
+          <h2 data-en="Choose your game" data-it="Scegli il tuo gioco">
+            Choose your game
+          </h2>
+          <p
+            data-en="Start with the category you want to practise."
+            data-it="Inizia dalla categoria che vuoi praticare."
+          >
+            Start with the category you want to practise.
+          </p>
+        </div>
+
+        <div class="games-grid">
+          <article class="game-card animals-card">
+            <div class="game-icon">
+              <img src="images/animals-icon.png" alt="Animals icon" />
+            </div>
+            <h3 data-en="Animals" data-it="Animali">Animals</h3>
+            <p
+              data-en="Match animal names in Italian and English with a playful picture game."
+              data-it="Abbina i nomi degli animali in italiano e inglese con un gioco illustrato."
+            >
+              Match animal names in Italian and English with a playful picture
+              game.
+            </p>
+            <a
+              href="https://valeriabrizzolari.github.io/italian-animals-game/"
+              class="card-button"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-en="Play Animals"
+              data-it="Gioca con gli animali"
+            >
+              Play Animals
+            </a>
+          </article>
+
+          <article class="game-card colours-card">
+            <div class="game-icon">
+              <img src="images/colours-icon.png" alt="Colours icon" />
+            </div>
+            <h3 data-en="Colours" data-it="Colori">Colours</h3>
+            <p
+              data-en="Learn everyday colour words and test yourself by clicking the right one."
+              data-it="Impara i nomi dei colori e mettiti alla prova cliccando quello giusto."
+            >
+              Learn everyday colour words and test yourself by clicking the
+              right one.
+            </p>
+            <a
+              href="https://valeriabrizzolari.github.io/italian-colors-game/"
+              class="card-button"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-en="Play Colours"
+              data-it="Gioca con i colori"
+            >
+              Play Colours
+            </a>
+          </article>
+
+          <article class="game-card fruit-card">
+            <div class="game-icon">
+              <img src="images/fruit-icon.png" alt="Fruit icon" />
+            </div>
+            <h3 data-en="Fruit" data-it="Frutta">Fruit</h3>
+            <p
+              data-en="Practise fruit vocabulary in both languages with a simple visual game."
+              data-it="Pratica il vocabolario della frutta in entrambe le lingue con un semplice gioco visivo."
+            >
+              Practise fruit vocabulary in both languages with a simple visual
+              game.
+            </p>
+            <a
+              href="https://valeriabrizzolari.github.io/italian-fruit-game/"
+              class="card-button"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-en="Play Fruit"
+              data-it="Gioca con la frutta"
+            >
+              Play Fruit
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="how-section card" id="how-it-works">
+        <div class="section-heading">
+          <h2 data-en="How it works" data-it="Come funziona">How it works</h2>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <h3 data-en="Pick a category" data-it="Scegli una categoria">
+              Pick a category
+            </h3>
+            <p
+              data-en="Choose animals, colours, or fruit."
+              data-it="Scegli animali, colori o frutta."
+            >
+              Choose animals, colours, or fruit.
+            </p>
+          </div>
+
+          <div class="step">
+            <div class="step-number">2</div>
+            <h3 data-en="Switch language" data-it="Cambia lingua">
+              Switch language
+            </h3>
+            <p
+              data-en="Practise Italian to English or English to Italian."
+              data-it="Pratica da italiano a inglese oppure da inglese a italiano."
+            >
+              Practise Italian to English or English to Italian.
+            </p>
+          </div>
+
+          <div class="step">
+            <div class="step-number">3</div>
+            <h3 data-en="Learn by playing" data-it="Impara giocando">
+              Learn by playing
+            </h3>
+            <p
+              data-en="Repeat, click, and build vocabulary as you go."
+              data-it="Ripeti, clicca e amplia il tuo vocabolario mentre giochi."
+            >
+              Repeat, click, and build vocabulary as you go.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p
+        data-en="Made with care for playful language learning."
+        data-it="Creato con cura per imparare le lingue giocando."
+      >
+        Made with care for playful language learning. © 2026 Valeria Brizzolari.
+        All rights reserved.
+      </p>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>
